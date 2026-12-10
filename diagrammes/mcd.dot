@@ -1,0 +1,76 @@
+graph MCD {
+  graph [layout=neato, splines=false, pad=0.3, bgcolor="white", fontname="Helvetica", dpi=150];
+  node  [fontname="Helvetica", fontsize=12];
+  edge  [fontname="Helvetica", fontsize=12, color="#555555", fontcolor="#b3261e", len=1.6];
+
+  // ---------- Entités (style JMerise) ----------
+  node [shape=plaintext];
+  REGION [pos="160,968", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>REGION</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_region</U><BR ALIGN="LEFT"/>nom_region<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  DEPARTEMENT [pos="492,968", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>DEPARTEMENT</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_departement</U><BR ALIGN="LEFT"/>nom_departement<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  COMMUNE [pos="825,968", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>COMMUNE</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>num_commune</U><BR ALIGN="LEFT"/>nom_commune<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  BUREAU [pos="1158,968", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>BUREAU</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_bureau</U><BR ALIGN="LEFT"/>nom_bureau<BR ALIGN="LEFT"/>adresse_bureau<BR ALIGN="LEFT"/>tel_bureau<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  OFFICIER [pos="1158,725", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>OFFICIER</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>matricule</U><BR ALIGN="LEFT"/>nom_officier<BR ALIGN="LEFT"/>prenom_officier<BR ALIGN="LEFT"/>date_prise_service<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  REGISTRE [pos="1536,762", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>REGISTRE</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_registre</U><BR ALIGN="LEFT"/>num_registre<BR ALIGN="LEFT"/>annee<BR ALIGN="LEFT"/>type_registre<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  PAYS [pos="160,50", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>PAYS</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>code_pays</U><BR ALIGN="LEFT"/>nom_pays<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  VILLE [pos="416,212", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>VILLE</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_ville</U><BR ALIGN="LEFT"/>nom_ville<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  ETABLISSEMENT_SANTE [pos="288,460", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>ETABLISSEMENT_SANTE</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_etablissement</U><BR ALIGN="LEFT"/>nom_etablissement<BR ALIGN="LEFT"/>type_etablissement<BR ALIGN="LEFT"/>adresse_etab<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  DECLARANT [pos="1132,190", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>DECLARANT</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>id_declarant</U><BR ALIGN="LEFT"/>num_piece_identite<BR ALIGN="LEFT"/>nom_declarant<BR ALIGN="LEFT"/>prenom_declarant<BR ALIGN="LEFT"/>adresse_declarant<BR ALIGN="LEFT"/>tel_declarant<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  ACTE_NAISSANCE [pos="736,455", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>ACTE_NAISSANCE</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>num_acte_naissance</U><BR ALIGN="LEFT"/>date_enregistrement<BR ALIGN="LEFT"/>nom_enfant<BR ALIGN="LEFT"/>prenom_enfant<BR ALIGN="LEFT"/>sexe<BR ALIGN="LEFT"/>date_naissance<BR ALIGN="LEFT"/>heure_naissance<BR ALIGN="LEFT"/>nom_pere<BR ALIGN="LEFT"/>prenom_pere<BR ALIGN="LEFT"/>nom_mere<BR ALIGN="LEFT"/>prenom_mere<BR ALIGN="LEFT"/>prenom_gp_paternel<BR ALIGN="LEFT"/>prenom_gm_paternelle<BR ALIGN="LEFT"/>prenom_gp_maternel<BR ALIGN="LEFT"/>prenom_gm_maternelle<BR ALIGN="LEFT"/>num_certificat_naiss<BR ALIGN="LEFT"/>date_certificat_naiss<BR ALIGN="LEFT"/>qualite_declarant<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+  ACTE_DECES [pos="1536,444", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
+    <TR><TD BGCOLOR="#f5d76e"><B>ACTE_DECES</B></TD></TR>
+    <TR><TD ALIGN="LEFT"><U>num_acte_deces</U><BR ALIGN="LEFT"/>date_enregistrement<BR ALIGN="LEFT"/>date_deces<BR ALIGN="LEFT"/>heure_deces<BR ALIGN="LEFT"/>lieu_deces<BR ALIGN="LEFT"/>num_certificat_deces<BR ALIGN="LEFT"/>date_certificat_deces<BR ALIGN="LEFT"/>nom_medecin_legiste<BR ALIGN="LEFT"/>qualite_declarant<BR ALIGN="LEFT"/></TD></TR></TABLE>>];
+
+  // ---------- Associations ----------
+  node [shape=ellipse, style=filled, fillcolor="#e3f0fb", color="#2b6cb0", fontsize=11, margin="0.04,0.02"];
+  APPARTENIR [pos="326,968"];  DEPENDRE [pos="659,968"];  RELEVER [pos="992,968"];
+  AFFECTER [pos="1158,843"];      TENIR [pos="1376,946"];
+  IMPLANTER [pos="57,503"];   SITUER [pos="275,125"];      LOCALISER [pos="345,330"];
+  INSCRIRE_N [pos="1068,568"]; DRESSER_N [pos="928,654"]; DECLARER_N [pos="928,276"];
+  NAITRE [pos="569,309"];      DELIVRER [pos="505,514"];
+  INSCRIRE_D [pos="1536,622"]; DRESSER_D [pos="1350,606"]; DECLARER_D [pos="1324,309"];
+  DECEDER [pos="1132,55"];     CONCERNER [pos="1132,422"];
+
+  // ---------- Liens et cardinalités ----------
+  REGION -- APPARTENIR [label="1,n"];       APPARTENIR -- DEPARTEMENT [label="1,1"];
+  DEPARTEMENT -- DEPENDRE [label="1,n"];    DEPENDRE -- COMMUNE [label="1,1"];
+  COMMUNE -- RELEVER [label="1,n"];         RELEVER -- BUREAU [label="1,1"];
+  BUREAU -- AFFECTER [label="1,n"];         AFFECTER -- OFFICIER [label="1,1"];
+  BUREAU -- TENIR [label="1,n"];            TENIR -- REGISTRE [label="1,1"];
+  BUREAU -- IMPLANTER [label="1,1"];        IMPLANTER -- VILLE [label="0,n"];
+  VILLE -- SITUER [label="1,1"];            SITUER -- PAYS [label="0,n"];
+  ETABLISSEMENT_SANTE -- LOCALISER [label="1,1"]; LOCALISER -- VILLE [label="0,n"];
+
+  ACTE_NAISSANCE -- INSCRIRE_N [label="1,1"];  INSCRIRE_N -- REGISTRE [label="0,n"];
+  ACTE_NAISSANCE -- DRESSER_N [label="1,1"];   DRESSER_N -- OFFICIER [label="0,n"];
+  ACTE_NAISSANCE -- DECLARER_N [label="1,1"];  DECLARER_N -- DECLARANT [label="0,n"];
+  ACTE_NAISSANCE -- NAITRE [label="1,1"];      NAITRE -- VILLE [label="0,n"];
+  ACTE_NAISSANCE -- DELIVRER [label="1,1"];    DELIVRER -- ETABLISSEMENT_SANTE [label="0,n"];
+
+  ACTE_DECES -- INSCRIRE_D [label="1,1"];  INSCRIRE_D -- REGISTRE [label="0,n"];
+  ACTE_DECES -- DRESSER_D [label="1,1"];   DRESSER_D -- OFFICIER [label="0,n"];
+  ACTE_DECES -- DECLARER_D [label="1,1"];  DECLARER_D -- DECLARANT [label="0,n"];
+  ACTE_DECES -- DECEDER [label="1,1"];     DECEDER -- VILLE [label="0,n"];
+  ACTE_DECES -- CONCERNER [label="1,1"];   CONCERNER -- ACTE_NAISSANCE [label="0,1"];
+}

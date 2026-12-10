@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "etat-civil",
+      "runtimeExecutable": "C:\\wamp64\\bin\\php\\php8.3.28\\php.exe",
+      "runtimeArgs": ["-S", "localhost:8080", "-t", "C:\\Users\\Dell\\Desktop\\etat_civil\\app"],
+      "port": 8080
+    }
+  ]
+}

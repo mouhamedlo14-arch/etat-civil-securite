@@ -1,0 +1,38 @@
+digraph GDF {
+  graph [rankdir=LR, nodesep=0.25, ranksep=0.9, fontname="Helvetica", dpi=170, pad=0.3, newrank=true];
+  node [fontname="Helvetica", fontsize=11];
+  edge [color="#444444", arrowsize=0.7];
+  // identifiants
+  node [shape=box, style="filled,bold", fillcolor="#f5d76e", color="#8a6d00"];
+  num_acte_deces; num_acte_naissance; id_registre; matricule; id_bureau; num_commune; id_departement; id_region;
+  id_declarant; id_etablissement; id_ville; code_pays;
+  // attributs non clés
+  node [shape=box, style="rounded,filled", fillcolor="#f4f6f9", color="#9aa4b2", fontsize=10];
+  a_ad [label="date_enregistrement, date_deces, heure_deces,\llieu_deces, nom_medecin_legiste,\lqualite_declarant\l"];
+  cert_d [label="num_certificat_deces\n(clé candidate)", fillcolor="#e3f0fb", color="#2b6cb0"];
+  a_cd [label="date_certificat_deces\l"];
+  a_an [label="date_enregistrement, nom_enfant, prenom_enfant, sexe,\ldate_naissance, heure_naissance, nom_pere, prenom_pere,\lnom_mere, prenom_mere, prenom_gp_paternel,\lprenom_gm_paternelle, prenom_gp_maternel,\lprenom_gm_maternelle, qualite_declarant\l"];
+  cert_n [label="num_certificat_naiss\n(clé candidate)", fillcolor="#e3f0fb", color="#2b6cb0"];
+  a_cn [label="date_certificat_naiss\l"];
+  a_reg [label="num_registre, annee, type_registre\l"];
+  a_off [label="nom_officier, prenom_officier,\ldate_prise_service\l"];
+  a_bur [label="nom_bureau, adresse_bureau, tel_bureau\l"];
+  a_com [label="nom_commune\l"]; a_dep [label="nom_departement\l"]; a_rgn [label="nom_region\l"];
+  a_dec [label="num_piece_identite, nom_declarant, prenom_declarant,\ladresse_declarant, tel_declarant\l"];
+  a_eta [label="nom_etablissement, type_etablissement,\ladresse_etab\l"];
+  a_vil [label="nom_ville\l"]; a_pay [label="nom_pays\l"];
+
+  num_acte_deces -> a_ad; num_acte_deces -> cert_d; cert_d -> a_cd;
+  num_acte_deces -> num_acte_naissance; num_acte_deces -> id_registre; num_acte_deces -> matricule;
+  num_acte_deces -> id_declarant; num_acte_deces -> id_ville [label=" (lieu décès)", fontsize=9, fontcolor="#666666"];
+  num_acte_naissance -> a_an; num_acte_naissance -> cert_n; cert_n -> a_cn;
+  num_acte_naissance -> id_registre; num_acte_naissance -> matricule; num_acte_naissance -> id_declarant;
+  num_acte_naissance -> id_etablissement; num_acte_naissance -> id_ville [label=" (lieu naissance)", fontsize=9, fontcolor="#666666"];
+  id_registre -> a_reg; id_registre -> id_bureau;
+  matricule -> a_off; matricule -> id_bureau;
+  id_bureau -> a_bur; id_bureau -> num_commune; id_bureau -> id_ville;
+  num_commune -> a_com; num_commune -> id_departement;
+  id_departement -> a_dep; id_departement -> id_region; id_region -> a_rgn;
+  id_declarant -> a_dec; id_etablissement -> a_eta; id_etablissement -> id_ville;
+  id_ville -> a_vil; id_ville -> code_pays; code_pays -> a_pay;
+}

