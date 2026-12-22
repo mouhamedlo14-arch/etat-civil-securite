@@ -3,7 +3,7 @@ require __DIR__ . '/inc.php';
 // VULNÉRABLE (V4) : aucune vérification de connexion ni de droit.
 // N'importe qui peut lire n'importe quel acte en changeant ?num= dans l'adresse (IDOR).
 $num = $_GET['num'] ?? '1';
-haut('Extrait d\'acte de naissance n° ' . $num);
+haut('Extrait d\'acte de naissance n° '. $num);
 
 $a = sql("SELECT an.*, CONCAT(d.prenom_declarant,' ',d.nom_declarant) AS declarant, d.num_piece_identite, d.tel_declarant
           FROM ACTE_NAISSANCE an JOIN DECLARANT d ON d.id_declarant = an.id_declarant
