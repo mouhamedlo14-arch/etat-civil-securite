@@ -117,7 +117,7 @@ Le registre de l'année est choisi automatiquement dans le bureau de l'officier.
             </option>
           <?php endforeach; ?>
         </select></label>
-      <label>Date d'enregistrement *
+      <label>Date d'enregistrement*
         <input type="date" name="date_enregistrement" value="<?= e($v['date_enregistrement']) ?>" required></label>
     </div>
   </fieldset>
