@@ -2,7 +2,7 @@
 require __DIR__ . '/inc.php';
 haut('Recherche d\'un acte de naissance');
 
-$r = $_GET['r'] ?? '';
+$r = $_GET['r'] ??'';
 ?>
 <form method="get">
   <label>Nom de l'enfant<input name="r" value="<?= $r /* VULNÉRABLE (V3) : non échappé */ ?>"></label>
