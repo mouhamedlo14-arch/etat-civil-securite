@@ -56,4 +56,4 @@ redirection après connexion limitée aux pages de l'application.
 - Officiers : OEC-1001 et OEC-1002 (Dakar-Plateau), OEC-2001 (Grand-Yoff), OEC-3001 (Thiès Nord).
 - Actes de naissance n° 1 à 5 (dont n° 5, une naissance à Paris).
 - Acte de décès n° 1 (concerne l'acte de naissance n° 1).
-- Pour tester un décès : `deces.php`, rechercher « SECK » ou « 2 ».
+- Pour tester un décès : `deces.php`, rechercher « SECK » ou « 2 »
