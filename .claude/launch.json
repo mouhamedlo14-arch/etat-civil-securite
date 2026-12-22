@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
-  "configurations": [
+  "configurations":[
     {
       "name": "etat-civil",
       "runtimeExecutable": "C:\\wamp64\\bin\\php\\php8.3.28\\php.exe",
