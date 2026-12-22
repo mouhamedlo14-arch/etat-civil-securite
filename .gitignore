@@ -12,7 +12,7 @@ Desktop.ini
 *.tmp
 php_errors.log
 
-# --- Dépendances éventuelles (si un jour on en ajoute) ---
+# -- Dépendances éventuelles (si un jour on en ajoute) ---
 /vendor/
 /node_modules/
 
