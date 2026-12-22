@@ -3,7 +3,7 @@ graph MCD {
   node  [fontname="Helvetica", fontsize=12];
   edge  [fontname="Helvetica", fontsize=12, color="#555555", fontcolor="#b3261e", len=1.6];
 
-  // ---------- Entités (style JMerise) ----------
+  // ---------- Entités (style JMerise) ---------
   node [shape=plaintext];
   REGION [pos="160,968", label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3" BGCOLOR="#fffbe6" COLOR="#8a6d00">
     <TR><TD BGCOLOR="#f5d76e"><B>REGION</B></TD></TR>
