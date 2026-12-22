@@ -1,6 +1,6 @@
 <?php
 $titre = 'Déclarations par année';
-// VULNÉRABLE (V4) : page accessible sans connexion.
+// VULNÉRABLE (V4) :page accessible sans connexion.
 define('PAGE_PUBLIQUE', true);
 require_once __DIR__ . '/inc/auth.php';
 
