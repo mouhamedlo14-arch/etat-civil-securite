@@ -2,7 +2,7 @@
 -- LABORATOIRE VOLONTAIREMENT VULNÉRABLE — usage pédagogique, en local uniquement
 -- Base séparée : etat_civil_labo (copie de etat_civil). Ne jamais déployer.
 -- Faille simulée : mots de passe stockés EN CLAIR, mot de passe par défaut.
--- =====================================================================
+-- ====================================================================
 USE etat_civil_labo;
 
 DROP TABLE IF EXISTS COMPTE;
