@@ -3,7 +3,7 @@
 -- À exécuter sur une base etat_civil déjà créée : ce script n'efface
 -- aucune donnée (phpMyAdmin > base etat_civil > Importer).
 -- Il est aussi inclus à la fin de etat_civil.sql.
--- =====================================================================
+-- ====================================================================
 USE etat_civil;
 
 CREATE TABLE IF NOT EXISTS UTILISATEUR (
