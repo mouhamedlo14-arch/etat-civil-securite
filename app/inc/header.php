@@ -3,7 +3,7 @@ require_once __DIR__ . '/auth.php';
 $page = basename($_SERVER['SCRIPT_NAME'], '.php');
 $titre = $titre ?? APP_TITLE;
 
-/** Icônes SVG (trait) utilisées dans l'interface d'administration. */
+/** Icônes SVG (trait) utilisées dans l'interface d'administration.*/
 function icon(string $nom): string
 {
     $p = [
