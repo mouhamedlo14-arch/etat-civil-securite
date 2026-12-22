@@ -236,5 +236,4 @@ input:focus, select:focus { outline: 2px solid var(--accent-2); border-color: va
   .shell { margin-left: 0; }
   main { padding: 0; max-width: none; }
   .doc { border: 0; box-shadow: none; padding: 0; max-width: none; }
-  .grid th, .grid td { font-size: 11px; padding: 5px 6px; }
-}
+  .grid th, .grid td { font-size: 11px; padding: 5px 6px; }}
