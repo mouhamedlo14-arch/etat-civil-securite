@@ -12,7 +12,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 haut('Gestion des officiers');
-if ($message) echo '<p class="msg ok">' . $message . '</p>';
+if ($message) echo '<p class="msg ok">' . $message. '</p>';
 ?>
 <form method="post">
   <label>Matricule<input name="matricule" value="OEC-1001"></label>
