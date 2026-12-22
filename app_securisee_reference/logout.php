@@ -8,4 +8,4 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && csrf_valide()) {
     header('Location: login.php?sortie=1');
     exit;
 }
-header('Location: ' . (utilisateur() ? 'index.php' : 'login.php'));
+header('Location: ' . (utilisateur() ? 'index.php': 'login.php'));
