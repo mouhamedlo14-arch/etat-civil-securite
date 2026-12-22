@@ -1,5 +1,5 @@
 digraph GDF {
-  graph [rankdir=LR, nodesep=0.25, ranksep=0.9, fontname="Helvetica", dpi=170, pad=0.3, newrank=true];
+  graph [rankdir=LR, nodesep=0.25, ranksep=0.9, fontname="Helvetica",dpi=170, pad=0.3, newrank=true];
   node [fontname="Helvetica", fontsize=11];
   edge [color="#444444", arrowsize=0.7];
   // identifiants
