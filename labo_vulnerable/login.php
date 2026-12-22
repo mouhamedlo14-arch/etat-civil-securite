@@ -21,7 +21,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 
 haut('Connexion');
-if ($message) echo '<p class="msg">' . $message . '</p>';
+if ($message) echo '<p class="msg">' . $message .'</p>';
 ?>
 <form method="post">
   <label>Identifiant<input name="login"></label>
