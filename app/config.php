@@ -1,5 +1,5 @@
 <?php
-// Paramètres de connexion à MySQL (à adapter : XAMPP/WAMP => root sans mot de passe)
+// Paramètres de connexion à MySQL (à adapter : XAMPP/WAMP=> root sans mot de passe)
 define('DB_HOST', getenv('EC_DB_HOST') ?: '127.0.0.1');
 define('DB_NAME', getenv('EC_DB_NAME') ?: 'etat_civil');
 define('DB_USER', getenv('EC_DB_USER') ?: 'root');
