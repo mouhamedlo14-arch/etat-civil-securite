@@ -2,7 +2,7 @@
 --  Projet SIMAC P12 - Bases de données relationnelles (UNCHK 2025-2026)
 --  Gestion des états civils d'une commune
 --  Script de création de la base de données MySQL / MariaDB
--- =====================================================================
+-- ====================================================================
 
 DROP DATABASE IF EXISTS etat_civil;
 CREATE DATABASE etat_civil CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
