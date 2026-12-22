@@ -1,7 +1,7 @@
 <?php
 /*
  * LABORATOIRE VOLONTAIREMENT VULNÉRABLE — projet de cybersécurité (UNCHK).
- * Chaque faille est marquée « VULNÉRABLE (Vx) ». La version corrigée est le dossier ../app.
+ * Chaque faille est marquée « VULNÉRABLE (Vx) ». La version corrigée est le dossier ../app
  * À lancer uniquement en local : php -S 127.0.0.1:8081 -t labo_vulnerable
  */
 session_start();                                    // VULNÉRABLE (V2) : cookie de session sans HttpOnly/SameSite
