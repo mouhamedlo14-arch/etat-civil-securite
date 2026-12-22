@@ -67,4 +67,4 @@ point était corrigé à l'origine.
 - Chacun crée une **branche** pour sa correction : `git checkout -b correction-v1-injection`
 - On **ne pousse pas** directement sur `main` : on ouvre une *pull request* pour relire à deux.
 - Un message de commit clair : `Corrige V1 : requêtes préparées dans deces.php`.
-- On teste **en local** que la faille ne marche plus avant de proposer la correction.
+- On teste **en local** que la faille ne marche plus avant de proposer la correction
