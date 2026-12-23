@@ -1,4 +1,4 @@
-# 🔐 État Civil — Labo de Cybersécurité Offensive & Défensive
+#  État Civil — Labo de Cybersécurité Offensive & Défensive
 
 > Application web de **gestion de l'état civil d'une commune**, conçue **volontairement vulnérable** à des fins pédagogiques. Un terrain d'entraînement pour apprendre à **identifier** puis **corriger** les failles web les plus courantes.
 
@@ -10,9 +10,9 @@
 
 Cette application contient des **failles de sécurité intentionnelles**.
 
-- ✅ À utiliser **uniquement en local**, sur votre propre machine, dans un environnement isolé.
-- ❌ **Ne jamais la déployer** sur un serveur accessible depuis Internet.
-- 🎓 Destinée à l'**apprentissage** et à l'**entraînement** (étudiants, autoformation, CTF internes).
+-  À utiliser **uniquement en local**, sur votre propre machine, dans un environnement isolé.
+-  **Ne jamais la déployer** sur un serveur accessible depuis Internet.
+-  Destinée à l'**apprentissage** et à l'**entraînement** (étudiants, autoformation, CTF internes).
 
 L'exploitation de systèmes sans autorisation est **illégale**. Entraînez-vous uniquement sur ce labo ou sur des cibles que vous avez le droit de tester.
 
@@ -47,9 +47,9 @@ Le projet fournit **deux versions** de la même application pour comparer le « 
 
 ```
 .
-├── app/                        # 🔴 Application VULNÉRABLE (la cible)
-├── app_securisee_reference/    # 🟢 Version corrigée (référence)
-├── labo_vulnerable/            # 🧪 Pages isolées par faille
+├── app/                        #  Application VULNÉRABLE (la cible)
+├── app_securisee_reference/    #  Version corrigée (référence)
+├── labo_vulnerable/            #  Pages isolées par faille
 ├── sql/
 │   ├── etat_civil.sql          # Base complète : tables, triggers, vue, données de test
 │   └── utilisateurs.sql        # Table des comptes seule
@@ -59,7 +59,7 @@ Le projet fournit **deux versions** de la même application pour comparer le « 
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 ### Prérequis
 - PHP 8.0+ avec les extensions `pdo_mysql` et `mbstring`
