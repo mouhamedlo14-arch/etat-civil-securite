@@ -18,7 +18,7 @@ L'exploitation de systèmes sans autorisation est **illégale**. Entraînez-vous
 
 ---
 
-## 🎯 Objectif
+##  Objectif
 
 Le projet fournit **deux versions** de la même application pour comparer le « avant / après » :
 
