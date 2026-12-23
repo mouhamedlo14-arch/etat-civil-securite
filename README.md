@@ -6,7 +6,7 @@
 
 ---
 
-## ⚠️ Avertissement
+##  Avertissement
 
 Cette application contient des **failles de sécurité intentionnelles**.
 
@@ -24,13 +24,13 @@ Le projet fournit **deux versions** de la même application pour comparer le « 
 
 | Version | Dossier | Rôle |
 | --- | --- | --- |
-| 🔴 **Vulnérable** | `app/` | La cible à attaquer. Chaque faille est commentée `VULNÉRABLE (Vx)` dans le code. |
-| 🟢 **Sécurisée (référence)** | `app_securisee_reference/` | La même application corrigée : montre comment chaque faille doit être réparée. |
-| 🧪 **Labo isolé** | `labo_vulnerable/` | Mini-pages isolées pour tester chaque faille une par une. |
+|  **Vulnérable** | `app/` | La cible à attaquer. Chaque faille est commentée `VULNÉRABLE (Vx)` dans le code. |
+|  **Sécurisée (référence)** | `app_securisee_reference/` | La même application corrigée : montre comment chaque faille doit être réparée. |
+|  **Labo isolé** | `labo_vulnerable/` | Mini-pages isolées pour tester chaque faille une par une. |
 
 ---
 
-## 🕳️ Les vulnérabilités à exploiter (V1 → V6)
+##  Les vulnérabilités à exploiter (V1 → V6)
 
 | # | Faille | Où ? | Correction (version sécurisée) |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Le projet fournit **deux versions** de la même application pour comparer le « 
 
 ---
 
-## 🗂️ Structure du dépôt
+##  Structure du dépôt
 
 ```
 .
@@ -90,7 +90,7 @@ EC_DB_HOST=127.0.0.1 EC_DB_USER=ec EC_DB_PASS='MonMotDePasse' php -S 127.0.0.1:8
 
 ---
 
-## 🔑 Comptes de démonstration
+##  Comptes de démonstration
 
 | Identifiant | Mot de passe | Rôle |
 | --- | --- | --- |
@@ -102,35 +102,35 @@ EC_DB_HOST=127.0.0.1 EC_DB_USER=ec EC_DB_PASS='MonMotDePasse' php -S 127.0.0.1:8
 
 ---
 
-## 🧭 Comment s'entraîner
+##  Comment s'entraîner
 
 1. **Reconnaissance** — cartographier l'application (pages, paramètres, formulaires).
 2. **Attaque** — exploiter chaque faille sur `app/` (V1 → V6).
 3. **Analyse** — comprendre la cause dans le code (commentaires `VULNÉRABLE (Vx)`).
 4. **Correction** — comparer avec `app_securisee_reference/` et appliquer le correctif.
-5. **Contre-test** — rejouer l'attaque : elle ne doit plus fonctionner. ✅
+5. **Contre-test** — rejouer l'attaque : elle ne doit plus fonctionner. 
 
-### 🛠️ Outils suggérés
+###  Outils suggérés
 `Kali Linux` · `Burp Suite` / `OWASP ZAP` (web applicatif) · `sqlmap` (injection SQL) · `nmap` & `ffuf` (reconnaissance) · `Metasploit` (services réseau)
 
 ---
 
-## 📄 Données de test
+##  Données de test
 
 - Actes de naissance n° 1 à 5 (dont n° 5, une naissance à Paris) ; acte de décès n° 1.
 - Pour tester un décès : page `deces.php`, rechercher « SECK » ou « 2 ».
 
 ---
 
-## 👥 Auteurs
+##  Auteurs
 
 Projet réalisé par **Mouhamed LO**, **Bara SAMBE**, **Ramatoulaye FAYE** et **Omar PANÉ**
 Université Numérique Cheikh Hamidou Kane (UNCHK) — Projet SIMAC P12, 2025-2026.
 
 ---
 
-## 📜 Usage & responsabilité
+## Usage & responsabilité
 
 Ce dépôt est fourni **à des fins éducatives uniquement**. Les auteurs déclinent toute responsabilité en cas d'usage malveillant ou hors d'un environnement de test autorisé. En l'utilisant, vous acceptez de ne l'exploiter que sur vos propres systèmes, en local.
 
-💬 Vos retours, suggestions et *write-ups* sont les bienvenus via les *issues* !
+ Vos retours, suggestions et *write-ups* sont les bienvenus via les *issues* !
